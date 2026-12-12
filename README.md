@@ -1,4 +1,4 @@
-# RTL Design & SystemVerilog Practice
+# RTL Design & SystemVerilog Learnings
 
 A collection of Verilog and SystemVerilog implementations focused on **RTL Design, Digital Logic Design, and Digital VLSI Design**.
 
