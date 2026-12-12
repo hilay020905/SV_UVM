@@ -1,4 +1,4 @@
-# RTL Design & SystemVerilog Learnings
+# RTL Design, SystemVerilog & UVM Learnings
 
 A collection of Verilog and SystemVerilog implementations focused on **RTL Design, Digital Logic Design, and Digital VLSI Design**.
 
